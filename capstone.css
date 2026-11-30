@@ -1,0 +1,198 @@
+ * {
+        margin: 0;
+        padding: 0;
+      }
+      body {
+        background-color: blueviolet;
+        color: white;
+      }
+
+      nav {
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+        height: 70px;
+        background-color: rgb(40, 40, 121);
+      }
+      nav ul {
+        display: flex;
+        justify-content: center;
+      }
+      nav ul li {
+        list-style: none;
+        margin: 0 18px;
+      }
+      nav ul li a {
+        text-decoration: none;
+        color: white;
+      }
+      nav ul li a:hover {
+        color: yellow;
+        font-size: 1.1rem;
+      }
+      .left {
+        font-size: 1.5rem;
+      }
+      .firstsection {
+        display: flex;
+        justify-content: space-around;
+        margin: 110px 0px;
+
+      }
+      .firstsection > div {
+        width: 40%;
+      }
+      .leftsection {
+        font-size: 3rem;
+      }
+       .leftsection .btn {
+        padding: 12px;
+        background-color: aqua;
+        color: black;
+        border: 2px solid white;
+        border-radius: 6px;
+        font-size: 20px;
+        cursor: pointer;
+        
+      }
+       .leftsection .btn:hover{
+        background-color: azure;
+       } 
+      .rightsection {
+        background-color:blueviolet;
+        width: 40%;
+      }
+      .rightsection img {
+        width: 80%;
+        height: 90%;
+        margin: 70px px;
+        background-color: blueviolet;
+      }
+      .purple {
+        color: rgb(31, 1, 60);
+      }
+
+      #element {
+        color: rgb(31, 1, 60);
+      }
+      .secondsection{
+        max-width: 80vw;
+        margin: 60px;
+        height: 80vh;
+      }
+      main hr{
+        border: 0;
+        margin: 40px 85px;
+        height: 1.5px;
+        background-color: aliceblue;
+      }
+      .secondsection h1{
+        height:1.9rem ;
+      }
+      .text-gray{
+        color: rgb(61, 3, 3);
+      }
+      .secondsection .box{
+        background-color: white;
+        width: 80vw;
+        height: 2px;
+        margin: 56px 0px;
+        display: flex;
+      }
+      .secondsection .vertical{
+        height: 93px;
+        width: 1px;
+        background-color: white;
+        margin: 0px 100px;
+
+      }
+      .image-top{
+        width: 23px;
+        position: relative;
+        top: -32px;
+        left: -9px;
+      }
+      .vertical-title{
+        position: relative;
+        top: 75px;
+        width: 150px;
+        font-size: 23px;
+
+      }
+     .vertical-desc{
+      position: relative;
+      top: 86px;
+      color: rgb(56, 3, 3);
+      width: 150px;
+      font-size: 20px;
+
+     } 
+     .container {
+    width: 400px;
+    margin: 50px auto;
+    padding: 25px;
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 0 10px gray;
+}
+
+h2 {
+    text-align: center;
+    color: #333;
+}
+
+p {
+    text-align: center;
+    color: gray;
+}
+
+label {
+    display: block;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 7px;
+    box-sizing: border-box;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+textarea {
+    height: 100px;
+    resize: none;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 20px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
+
+#message {
+    font-weight: bold;
+}
+
+footer{
+  background-color:rgb(40, 40, 121) ;
+  margin: 0px 0px;
+  height: 30px;
+  font-size: 20px;
+}
+
+.foot{
+  display: flex;
+  justify-self: center;
+}
